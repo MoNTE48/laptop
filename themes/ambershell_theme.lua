@@ -44,6 +44,8 @@ laptop.register_theme("Amber Shell", {
 		['laptop_tetris_icon.png'] = 'laptop_theme_ambershell_tetris_icon.png',
 		['laptop_cs_bos.png'] = 'laptop_theme_ambershell_cs_bos_icon.png',
 		['laptop_tnt.png'] = 'laptop_theme_ambershell_tnt_icon.png',
+		['laptop_2048_icon.png'] = 'laptop_theme_ambershell_2048_icon.png',
+		['laptop_tictactoe_icon.png'] = 'laptop_theme_ambershell_tictactoe_icon.png',
 		['laptop_realchess_chessboard_icon.png'] = 'laptop_theme_ambershell_realchess_chessboard_icon.png',
 		['laptop_calculator.png'] = 'laptop_theme_ambershell_calculator_icon.png',
 		['laptop_notes_pad.png'] = 'laptop_theme_ambershell_notepad_icon.png',

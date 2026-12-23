@@ -55,6 +55,25 @@ Score: @1=Счёт: @1
 New Game=Новая Игра
 Start a new game=Начать новую игру
 
+#2048=2048
+Tile Merging Game=Игра со сложением плиток
+Best: @1=Рекорд: @1
+You win!=Победа!
+Game over!=Игра окончена!
+Continue=Продолжить
+
+Tic-Tac-Toe=Крестики-нолики
+Three in a Row Game=Игра «Три в ряд»
+Turn: @1=Ходит: @1
+@1 wins!=Победа: @1!
+Draw!=Ничья!
+Draws: @1=Ничьи: @1
+Computer=Компьютер
+New match:=Новый матч:
+Against the computer=Против компьютера
+Two players=Два игрока
+Someone else is playing, try again later=Сейчас играет кто-то другой, попробуй позже
+
 Notepad=Блокнот
 Write Text Documents=Написание текстовых документов
 

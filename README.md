@@ -53,6 +53,8 @@ The mod includes next components:
 | tetris | Tetris clone | by kilbith (Ported from homedecor by bell07) |
 | TNTsweeper | Minesweeper clone | by bell07 |
 | realchess | Chess game | by kilbith (Ported from realchess by bell07) |
+| 2048 | Tile merging game | by MultiCraft |
+| tictactoe | Tic-tac-toe for two players or against the computer | by MultiCraft |
 
 ## Themes
 | Name | Description | Author |

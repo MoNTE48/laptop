@@ -80,10 +80,10 @@ end
 -- load all apps
 local app_path = minetest.get_modpath('laptop')..'/apps/'
 local app_list = {
-	"browser", "calculator", "cs-bos", "launcher",
+	"2048", "browser", "calculator", "cs-bos", "launcher",
 	"launcher_settings", "mail", "os_dialogs", "os_print",
 	"painting", "realchess", "removable", "shell-os",
-	"stickynote", "tetris", "TNTsweeper"
+	"stickynote", "tetris", "tictactoe", "TNTsweeper"
 }
 
 for _, file in ipairs(app_list) do
